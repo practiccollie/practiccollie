@@ -10,7 +10,7 @@
 
 ---
 
-I find and responsibly disclose security vulnerabilities in software - from web applications to the open-source supply chain and the tooling developers build on top of.
+I find and responsibly disclose security vulnerabilities - in software, services, and the systems organizations rely on - from AI and developer tooling to web applications, cloud platforms, and the open-source supply chain. I work with anyone who owns the risk: individual maintainers, open-source projects, startups, and enterprises alike.
 
 ### Research focus
 
