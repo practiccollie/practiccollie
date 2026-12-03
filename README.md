@@ -10,21 +10,21 @@
 
 ---
 
-I find and responsibly disclose security vulnerabilities in software — from web applications to the open-source supply chain and the tooling developers build on top of.
+I find and responsibly disclose security vulnerabilities in software - from web applications to the open-source supply chain and the tooling developers build on top of.
 
 ### Research focus
 
-- **AI & agentic tooling** — the security of AI coding agents, agentic developer tools, and the model-facing surfaces they expose (my primary focus)
-- **Web & application security** — SSRF, origin isolation and sandbox escape, authentication and authorization flaws, injection
-- **Secrets & supply chain** — credential exposure, CI/CD pipeline abuse, and open-source package security
+- **AI & agentic tooling** - the security of AI coding agents, agentic developer tools, and the model-facing surfaces they expose (my primary focus)
+- **Web & application security** - SSRF, origin isolation and sandbox escape, authentication and authorization flaws, injection
+- **Secrets & supply chain** - credential exposure, CI/CD pipeline abuse, and open-source package security
 
 ### Coordinated disclosure
 
-I report privately first — vendor Private Vulnerability Reporting / GitHub Security Advisory, CERT/CC, or a CVE Numbering Authority — and keep details under embargo until a fix ships or 90 days pass, whichever comes first. I work with maintainers to get issues fixed and CVEs assigned, and I keep proof-of-concept material private and canary-only.
+I report privately first - vendor Private Vulnerability Reporting / GitHub Security Advisory, CERT/CC, or a CVE Numbering Authority - and keep details under embargo until a fix ships or 90 days pass, whichever comes first. I work with maintainers to get issues fixed and CVEs assigned, and I keep proof-of-concept material private and canary-only.
 
 ### Contact
 
-- **Email:** practiccollie@gmail.com — PGP key available on request for encrypted reports
+- **Email:** practiccollie@gmail.com - PGP key available on request for encrypted reports
 - For a security issue in your project, a private report (Security Advisory / PVR) is always welcome.
 
 ---
