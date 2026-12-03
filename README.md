@@ -1,5 +1,5 @@
 <h1 align="center">Or Amar</h1>
-<p align="center"><b>Independent Security Researcher · Application &amp; Supply-Chain Security</b></p>
+<p align="center"><b>Independent Security Researcher · AI, Application &amp; Supply-Chain Security</b></p>
 
 <p align="center">
   <a href="mailto:practiccollie@gmail.com"><img src="https://img.shields.io/badge/contact-practiccollie%40gmail.com-informational?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -14,9 +14,9 @@ I find and responsibly disclose security vulnerabilities in software — from we
 
 ### Research focus
 
+- **AI & agentic tooling** — the security of AI coding agents, agentic developer tools, and the model-facing surfaces they expose (my primary focus)
 - **Web & application security** — SSRF, origin isolation and sandbox escape, authentication and authorization flaws, injection
 - **Secrets & supply chain** — credential exposure, CI/CD pipeline abuse, and open-source package security
-- **AI & agentic tooling** — the security of AI coding agents and the developer tools that embed them
 
 ### Coordinated disclosure
 
