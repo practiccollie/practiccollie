@@ -20,7 +20,7 @@ I find and responsibly disclose security vulnerabilities in software - from web 
 
 ### Coordinated disclosure
 
-I report privately first - vendor Private Vulnerability Reporting / GitHub Security Advisory, CERT/CC, or a CVE Numbering Authority - and keep details under embargo until a fix ships or 90 days pass, whichever comes first. I work with maintainers to get issues fixed and CVEs assigned, and I keep proof-of-concept material private and canary-only.
+I report privately first - directly to the affected vendor, or through the appropriate coordinator or CVE Numbering Authority - and keep details under embargo until a fix ships or 90 days pass, whichever comes first. I work with maintainers to get issues fixed and CVEs assigned, and I keep proof-of-concept material private and canary-only.
 
 ### Contact
 
